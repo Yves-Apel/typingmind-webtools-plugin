@@ -35,5 +35,12 @@ async function webtools_search(params, userSettings) {
   if (Array.isArray(params.allowed_domains) && params.allowed_domains.length) {
     payload.allowed_domains = params.allowed_domains;
   }
+  if (params.profile) {
+    payload.profile = String(params.profile);
+  }
+  const fixed = String((userSettings && userSettings.profile) || '');
+  if (fixed && fixed !== 'Server-Standard') {
+    payload.profile_fixed = fixed;
+  }
   return await webtoolsCall('search', payload, userSettings);
 }
