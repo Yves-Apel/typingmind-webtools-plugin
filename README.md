@@ -32,17 +32,18 @@ numbered sources). Both need the plugin above.
 
 **As a skill** (works in any chat, with any model):
 
-1. TypingMind → **Plugins** → **Skills** → **+ Add skill** → **From GitHub URL**
-   (TypingMind requires a signed-in Cloud Sync account for this).
-2. Paste:
-   `https://github.com/Yves-Apel/typingmind-webtools-plugin/tree/main/skills/webtools-deep-research`
-3. In a chat: enable plugins, then switch on **WebTools** and the skill
-   **webtools-deep-research**.
+1. Download [`skills/webtools-deep-research/SKILL.md`](skills/webtools-deep-research/SKILL.md)
+   (or take it from the page "Deep Research" of your WebTools server).
+2. TypingMind → **Plugins** → **Skills** → **+ Add skill** → tab
+   **From .skill, .zip or SKILL.md** → drop the file → **Continue**.
+3. In a chat: open the plugin menu, switch on **Plugins**, then
+   **WebTools** and the skill **Webtools Deep Research**. Leave
+   TypingMind's own **Web Browser** (model tools) off.
 
-Without Cloud Sync: download
-[`skills/webtools-deep-research/SKILL.md`](skills/webtools-deep-research/SKILL.md)
-(or take it from the page "Deep Research" of your WebTools server) and upload
-it in the same dialog under **From .skill, .zip or SKILL.md**.
+If you are signed in to TypingMind, step 1 and 2 also work with the tab
+**From GitHub URL** and the address
+`https://github.com/Yves-Apel/typingmind-webtools-plugin/tree/main/skills/webtools-deep-research`
+(without signing in, TypingMind refuses GitHub installs).
 
 Skills are installed as a snapshot: after an update, uninstall the skill
 and install it again.
