@@ -24,10 +24,42 @@ TypingMind (same address) and check its settings.
 
 The server part is not public.
 
+## Deep research
+
+Two ways to give a model a thorough research procedure (plan, several
+searches, read the main sources, cross-check, report with summary and
+numbered sources). Both need the plugin above.
+
+**As a skill** (works in any chat, with any model):
+
+1. TypingMind → **Plugins** → **Skills** → **+ Add skill** → **From GitHub URL**
+   (TypingMind requires a signed-in Cloud Sync account for this).
+2. Paste:
+   `https://github.com/Yves-Apel/typingmind-webtools-plugin/tree/main/skills/webtools-deep-research`
+3. In a chat: enable plugins, then switch on **WebTools** and the skill
+   **webtools-deep-research**.
+
+Without Cloud Sync: download
+[`skills/webtools-deep-research/SKILL.md`](skills/webtools-deep-research/SKILL.md)
+(or take it from the page "Deep Research" of your WebTools server) and upload
+it in the same dialog under **From .skill, .zip or SKILL.md**.
+
+Skills are installed as a snapshot: after an update, uninstall the skill
+and install it again.
+
+**As an agent:** create an agent in TypingMind, paste the text of
+[`agents/deep-research.md`](agents/deep-research.md) as its system
+instruction and assign the WebTools plugin to it.
+
+The agent text is the skill text with a short introduction; keep both in
+sync.
+
 ## Files
 
 - `plugin.json` – plugin definition (functions, settings)
 - `webtools-search.js`, `webtools-fetch.js` – function code (runs in
   TypingMind's sandboxed plugin frame in the browser)
+- `skills/webtools-deep-research/SKILL.md` – deep research skill
+- `agents/deep-research.md` – system instruction for a deep research agent
 
-Version 0.3.0 (needs WebTools server 0.3 or later for profiles) · © 2026 Yves Apel. All rights reserved.
+Version 0.4.0 (needs WebTools server 0.5 or later for the date in search answers; works with 0.3 and later otherwise) · © 2026 Yves Apel. All rights reserved.

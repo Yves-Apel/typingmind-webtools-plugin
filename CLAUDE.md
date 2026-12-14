@@ -14,4 +14,7 @@ Public companion repository of the private project "TypingMind Web Tools"
   JavaScript, one top-level function named like `openaiSpec.name`, no
   external libraries. Errors are returned to the model as `{ error }`.
 - Keep `plugin.json` in sync with the server's API (`search`, `fetch`).
+- `agents/deep-research.md` is a short introduction plus the body of
+  `skills/webtools-deep-research/SKILL.md`, unchanged. The server keeps
+  copies of both files in `app/data/`; its tests compare them.
 - Update the version line in `README.md` with every change.
