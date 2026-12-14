@@ -16,7 +16,7 @@
         {
             "name": "accessKey",
             "label": "Zugangsschlüssel",
-            "description": "The access_key from config.php on the server.",
+            "description": "The access key from the page \"Plugin\" of your WebTools server (shown once when it is created).",
             "type": "password",
             "required": true
         }

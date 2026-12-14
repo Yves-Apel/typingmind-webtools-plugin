@@ -26,4 +26,4 @@ The server part is not public.
 - `webtools-search.js`, `webtools-fetch.js` – function code (runs in
   TypingMind's sandboxed plugin frame in the browser)
 
-Version 0.0.1 · © 2026 Yves Apel. All rights reserved.
+Version 0.0.2 · © 2026 Yves Apel. All rights reserved.
