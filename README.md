@@ -63,4 +63,4 @@ sync.
 - `skills/webtools-deep-research/SKILL.md` – deep research skill
 - `agents/deep-research.md` – system instruction for a deep research agent
 
-Version 0.4.0 (needs WebTools server 0.5 or later for the date in search answers; works with 0.3 and later otherwise) · © 2026 Yves Apel. All rights reserved.
+Version 0.4.1 (needs WebTools server 0.5 or later for the date in search answers; works with 0.3 and later otherwise) · © 2026 Yves Apel. All rights reserved.

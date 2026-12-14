@@ -36,16 +36,20 @@ then continue without waiting.
   depth (it costs more). If the user's plugin settings fix a profile, the
   server ignores your choice; the field `profile` in the answer shows the
   one used.
+- Run the **first search alone** and read `today` in its answer. Only
+  then run the further searches (several at once is fine).
 - Several searches per sub-question, with different wording. Short
   keyword queries (3 to 8 words) work best.
 - Search in the language of the best sources: French for Luxembourg law,
   German for German law, the local language for local topics, English for
-  international, scientific and technical topics. Search in two languages
-  when one is not enough.
+  international, scientific and technical topics. When the best sources
+  are in another language than the question, run at least one search per
+  sub-question in that language.
 - **Do not put a year or date into the query** unless the question is
   about a specific period. Your training data is older than today; a
   guessed year hides newer pages. The answer of `webtools_search` contains
-  `today`: use it to judge how current a source is.
+  `today`: use it to judge how current a source is, and take the current
+  year only from there, never from memory.
 - Use `allowed_domains` to search official sources directly, for example
   a government's law portal, an authority, a standards body or a
   manufacturer.
