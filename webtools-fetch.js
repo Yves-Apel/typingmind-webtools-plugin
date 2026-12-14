@@ -14,7 +14,7 @@ async function webtoolsCall(action, payload, userSettings) {
   }
   let res;
   try {
-    res = await fetch(base + '/api.php?action=' + action, {
+    res = await fetch(base + '/api/v1/' + action, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + key },
       body: JSON.stringify(payload)
@@ -31,5 +31,10 @@ async function webtoolsCall(action, payload, userSettings) {
 }
 
 async function webtools_fetch(params, userSettings) {
-  return await webtoolsCall('fetch', { url: String(params.url || '') }, userSettings);
+  const payload = { url: String(params.url || '') };
+  const part = parseInt(params.part, 10);
+  if (part > 1) {
+    payload.part = part;
+  }
+  return await webtoolsCall('fetch', payload, userSettings);
 }
