@@ -66,7 +66,7 @@
                                 "gruendlich",
                                 "akribisch"
                             ],
-                            "description": "Optional search depth. schnell: few quick results for simple facts. standard: everyday questions. gruendlich: more results with longer excerpts, for research. akribisch: many results with long excerpts, only for the hardest research questions (costs more). Leave out to use the default. The user's plugin settings may override it; the answer shows the profile used."
+                            "description": "Search depth. schnell: few quick results for simple facts. standard: everyday questions. gruendlich: more results with longer excerpts; use it for every search of a research task. akribisch: many results with long excerpts, only for the hardest research questions (costs more). Without it, the server default applies (usually standard). The user's plugin settings may override it; the answer shows the profile used."
                         }
                     },
                     "required": [

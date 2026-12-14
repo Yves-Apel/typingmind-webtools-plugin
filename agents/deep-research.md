@@ -31,7 +31,8 @@ then continue without waiting.
 
 ## 3. Search
 
-- Use `profile: "gruendlich"` for research searches. Use `"akribisch"`
+- Pass `profile: "gruendlich"` in **every** `webtools_search` call of a
+  research (without it, the server uses its shorter default). Use `"akribisch"`
   only for the hardest sub-questions or when the user wants maximum
   depth (it costs more). If the user's plugin settings fix a profile, the
   server ignores your choice; the field `profile` in the answer shows the

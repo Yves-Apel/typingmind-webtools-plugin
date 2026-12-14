@@ -3,7 +3,7 @@ name: webtools-deep-research
 description: Thorough web research with the WebTools plugin (webtools_search, webtools_fetch) that ends in a sourced report. Use when the user asks for deep research, a detailed investigation, a report, a comparison of options, the legal or technical situation of a topic, or says "recherchiere gründlich", "Deep Research", "fais une recherche approfondie". Not for quick facts that one search answers.
 metadata:
   author: Yves Apel
-  version: "0.4.1"
+  version: "0.4.2"
 ---
 
 # Deep research with WebTools
@@ -30,7 +30,8 @@ then continue without waiting.
 
 ## 3. Search
 
-- Use `profile: "gruendlich"` for research searches. Use `"akribisch"`
+- Pass `profile: "gruendlich"` in **every** `webtools_search` call of a
+  research (without it, the server uses its shorter default). Use `"akribisch"`
   only for the hardest sub-questions or when the user wants maximum
   depth (it costs more). If the user's plugin settings fix a profile, the
   server ignores your choice; the field `profile` in the answer shows the

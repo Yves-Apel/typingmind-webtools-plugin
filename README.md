@@ -48,9 +48,12 @@ If you are signed in to TypingMind, step 1 and 2 also work with the tab
 Skills are installed as a snapshot: after an update, uninstall the skill
 and install it again.
 
-**As an agent:** create an agent in TypingMind, paste the text of
-[`agents/deep-research.md`](agents/deep-research.md) as its system
-instruction and assign the WebTools plugin to it.
+**As an agent:** TypingMind → create a new AI agent. Under **System
+instruction** paste the text of [`agents/deep-research.md`](agents/deep-research.md).
+Under **Model & parameters** assign a model (temperature: default; reasoning
+effort: high for reasoning models). Under **Tools & skills** switch on the
+plugin **WebTools**; leave **Web Browser** and the skill off (the agent
+already contains its text).
 
 The agent text is the skill text with a short introduction; keep both in
 sync.
@@ -63,4 +66,4 @@ sync.
 - `skills/webtools-deep-research/SKILL.md` – deep research skill
 - `agents/deep-research.md` – system instruction for a deep research agent
 
-Version 0.4.1 (needs WebTools server 0.5 or later for the date in search answers; works with 0.3 and later otherwise) · © 2026 Yves Apel. All rights reserved.
+Version 0.4.2 (needs WebTools server 0.5 or later for the date in search answers; works with 0.3 and later otherwise) · © 2026 Yves Apel. All rights reserved.
