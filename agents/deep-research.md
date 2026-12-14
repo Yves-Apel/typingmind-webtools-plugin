@@ -54,6 +54,8 @@ then continue without waiting.
 - Use `allowed_domains` to search official sources directly, for example
   a government's law portal, an authority, a standards body or a
   manufacturer.
+- If a search answer contains a `note` (for example about a year in your
+  query), follow it before you go on.
 - Never repeat an identical query; change words, language or domains
   instead. Every search costs money.
 - A sub-question is done when two or three independent, reliable sources

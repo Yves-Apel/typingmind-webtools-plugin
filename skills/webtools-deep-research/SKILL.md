@@ -3,7 +3,7 @@ name: webtools-deep-research
 description: Thorough web research with the WebTools plugin (webtools_search, webtools_fetch) that ends in a sourced report. Use when the user asks for deep research, a detailed investigation, a report, a comparison of options, the legal or technical situation of a topic, or says "recherchiere gründlich", "Deep Research", "fais une recherche approfondie". Not for quick facts that one search answers.
 metadata:
   author: Yves Apel
-  version: "0.4.2"
+  version: "0.4.3"
 ---
 
 # Deep research with WebTools
@@ -53,6 +53,8 @@ then continue without waiting.
 - Use `allowed_domains` to search official sources directly, for example
   a government's law portal, an authority, a standards body or a
   manufacturer.
+- If a search answer contains a `note` (for example about a year in your
+  query), follow it before you go on.
 - Never repeat an identical query; change words, language or domains
   instead. Every search costs money.
 - A sub-question is done when two or three independent, reliable sources
